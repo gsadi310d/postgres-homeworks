@@ -24,3 +24,9 @@
 - Написать скрипт в `main.py`, который заполнит созданные таблицы данными из `north_data`
 - Для подключения к БД использовать библиотеку `psycopg2`
 - Зайти в pgAdmin и убедиться, что данные в таблицах есть
+
+### Запуск программы
+
+- Установить Poetry
+- Переименовать homework-1/constants.py.example в homework-1/constants.py и изменить параметр DB_PASSWORD = "твой_пароль"
+- Запустить "poetry run python homework-1/main.py"
